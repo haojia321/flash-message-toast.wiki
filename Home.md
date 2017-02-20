@@ -1,7 +1,7 @@
 # flash-message-toast
 Package for displaying flash message or toast message to the user with preset animation.
 
-You can see [Demo from here](http://www.haojia.space/flash-message-toast) or [Demo from here](https://haojia.herokuapp.com/flash-message-toast).
+You can see demo from [Location1](http://www.haojia.space/flash-message-toast) or [Location2](https://haojia.herokuapp.com/flash-message-toast).
 
 ## Usage
     import { Message } from 'meteor/haojia321:flash-message-toast';   
