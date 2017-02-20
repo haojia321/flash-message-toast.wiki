@@ -39,7 +39,12 @@ Optional. function will be called after flash message is remove from the UI.
 
 Returns id of the flash message dom element.
 
-### FlashMessage.hide(id);  
+### FlashMessage.hide(id, obj);  
 Argument: id String
 * **id** _string_
-Required. id of the flash message dom element.
+Required. id of the flash message dom element.  
+Argument: obj Object
+* **beforeHide** _function_  
+Optional. function will be called before flash message is removed from the UI.  
+* **afterHide** _function_  
+Optional. function will be called after flash message is remove from the UI.  
