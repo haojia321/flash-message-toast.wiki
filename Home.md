@@ -43,6 +43,7 @@ Returns id of the flash message dom element.
 Argument: id String
 * **id** _string_
 Required. id of the flash message dom element.  
+
 Argument: obj Object
 * **beforeHide** _function_  
 Optional. function will be called before flash message is removed from the UI.  
